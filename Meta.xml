@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<PluginData xmlns:xsd="http://www.w3.org/2001/XMLSchema"
+            xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+            xsi:type="GitHubPlugin">
+  <Id>ArthurGamerHD/SEScriptDebugSymbols</Id>
+  <FriendlyName>Script Debug Symbols</FriendlyName>
+  <Author>Arthur</Author>
+  <Tooltip>Compiles mods and in-game scripts as debug builds with symbols, so you can step through them in a debugger.</Tooltip>
+  <Description>Turns mod and in-game (Programmable Block) script compilation into a real debug build: Debug optimization level, a portable PDB with the compiled source embedded, and the PDB actually passed to Assembly.Load.
+
+Attach a .NET debugger (Rider, Visual Studio, VS Code) to the game to set breakpoints and step through script code.
+Optionally remaps line numbers back to the original files for MDK projects.
+
+Intended for script and mod developers; debug builds run slower than the default optimized ones.</Description>
+  <SourceDirectories>
+    <Directory>ScriptDebugSymbols</Directory>
+  </SourceDirectories>
+  <Runtimes>NETCoreApp</Runtimes>
+  <Commit>47cd75e1400aea4a9485fe81107d9a647af9914e</Commit>
+</PluginData>
